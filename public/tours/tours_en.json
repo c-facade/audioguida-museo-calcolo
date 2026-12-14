@@ -444,6 +444,27 @@
 				"text": "In 1972, the HP 35 was produced, the first pocket calculator capable of calculating logarithms and trigonometric function values, which you see on the left side above the striking Olivetti Divisumma 18. While almost all calculator manufacturers were focused on price reduction, HP maintained high costs, increased functionality, and introduced the first programmable pocket calculator to the market in 1974, the HP 65, programmable via a magnetic card.\nTexas Instruments, a manufacturer of integrated circuits, was a leading company in the field of pocket calculators, with products such as the TI-35, or the famous TI-58 which achieved great success due to its ease of programming.\nItalian products from Lagomarsino and Olivetti are also on display.",
 				"duration": 52,
 				"annotations": []
+			},
+			{
+				"key": "sala-cray",
+				"slug": "sala-cray",
+				"isRoom": "true",
+				"room": 7,
+				"number": "6",
+				"title": "Sala Cray",
+				"date" : "",
+				"artist": "",
+				"preview": false,
+				"artistBio": "",
+				"artistText": "",
+				"artistLink": "",
+				"narrator": "",
+				"narratorText": "",
+				"museumLocation": "Via dei Macelli 2B, Pisa",
+				 "description": "The room dedicated to Cray supercomputers",
+    		"text": "Seymour Cray founded Cray Research in 1972, where he designed the Cray-1 and Cray-2. To increase computing speed, he worked on the architecture, the physical layout of the circuits, and the cooling system simultaneously.\nHis working method favoured simple solutions and small teams of designers. His machines became essential tools for scientific research and industrial simulations.\nThey solved mathematical problems requiring enormous amounts of computation, ranging from weather forecasting to simulations of the behaviour of aircraft and materials.",
+				"duration": 0,
+				"annotations": []
 			}
 		]
 	}

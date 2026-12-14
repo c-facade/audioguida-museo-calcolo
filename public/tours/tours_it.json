@@ -445,6 +445,27 @@
 				"text": "Nel 1972 venne prodotta l'HP 35, la prima calcolatrice tascabile in grado di calcolare logaritmi e valori di funzioni trigonometriche, che vedete nella parte sinistra sopra l'appariscente Olivetti Divisumma 18. Mentre quasi tutte le case di produzione di calcolatori erano concentrate sulla riduzione dei prezzi, la HP mantenne costi alti, aumentò la funzionalità e introdusse sul mercato il primo calcolatore tascabile programmabile nel 1974, l'HP 65, programmabile tramite una schedina magnetica.\nLa Texas Instrument, produttrice di circuiti integrati, fu un'azienda leader nel campo delle calcolatrici tascabili, con prodotti come la TI-35, o la famosa TI-58 che ebbe un grande successo grazie alla sua facilità di programmazione.\nIn esposizione non mancano i prodotti italiani, di Lagomarsino e Olivetti.",
 				"duration": 57,
 				"annotations": []
+			},
+			{
+				"key": "sala-cray",
+				"slug": "sala-cray",
+				"isRoom": "true",
+				"room": 7,
+				"number": "6",
+				"title": "Sala Cray",
+				"date" : "",
+				"artist": "",
+				"preview": false,
+				"artistBio": "",
+				"artistText": "",
+				"artistLink": "",
+				"narrator": "",
+				"narratorText": "",
+				"museumLocation": "Via dei Macelli 2B, Pisa",
+				"description": "La sala dedicata ai supercalcolatori Cray",
+				"text": "Seymour Cray fondò Cray Research nel 1972, dove progettò il Cray-1 e il Cray-2. Per aumentare la velocità di calcolo, curava insieme l'architettura, la disposizione fisica dei circuiti, e il raffreddamento.\nIl suo metodo di lavoro privilegiava soluzioni semplici e piccoli gruppi di progettisti. Le sue macchine divennero strumenti per la ricerca scientifica e le simulazioni industriali.\nRisolvevano problemi matematici che richiedevano quantità enormi di calcoli, dalle previsioni meteorologiche alla simulazione del comportamento di aerei e materiali.",
+				"duration": 0,
+				"annotations": []
 			}
 		]
 	}
