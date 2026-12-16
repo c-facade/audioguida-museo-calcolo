@@ -450,7 +450,7 @@
 				"slug": "sala-cray",
 				"isRoom": "true",
 				"room": 7,
-				"number": "6",
+				"number": "7",
 				"title": "Sala Cray",
 				"date" : "",
 				"artist": "",
@@ -463,7 +463,7 @@
 				"museumLocation": "Via dei Macelli 2B, Pisa",
 				 "description": "The room dedicated to Cray supercomputers",
     		"text": "Seymour Cray founded Cray Research in 1972, where he designed the Cray-1 and Cray-2. To increase computing speed, he worked on the architecture, the physical layout of the circuits, and the cooling system simultaneously.\nHis working method favoured simple solutions and small teams of designers. His machines became essential tools for scientific research and industrial simulations.\nThey solved mathematical problems requiring enormous amounts of computation, ranging from weather forecasting to simulations of the behaviour of aircraft and materials.",
-				"duration": 0,
+				"duration": 37,
 				"annotations": []
 			}
 		]

@@ -20,7 +20,7 @@ Il prototipo originale che ho forkato utilizza [Next.js](https://nextjs.org/), [
 
 Basato su https://github.com/shadcn/next-template ([Website](https://template.shadcn.com/), [UI Components](https://ui.shadcn.com/)),
 che è una implementazione di [Radix UI](https://www.radix-ui.com/) con [Tailwind](https://tailwindcss.com/).
-L'audio è generato tramite un Text-To-Speech generato da [Luvvoice](https://luvvoice.com/).
+L'audio è generato tramite un Text-To-Speech generato da [Luvvoice](https://luvvoice.com/). Voci: Aria per inglese, Isabella per italiano.
 
 ## Caratteristiche
 
